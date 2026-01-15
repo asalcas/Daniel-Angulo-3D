@@ -26,7 +26,7 @@ onMounted(async () => {
         <div>
             <h3 class="font-bold text-4xl text-whitefonts">LASTEST PROJECTS</h3>
             <div
-                class="p-10 gap-5 flex flex-wrap mt-10 justify-center content-center"
+                class="p-10 flex flex-wrap mt-8 justify-center content-center lg:gap-5"
             >
                 <projectCard
                     v-for="project in projects"

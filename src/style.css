@@ -9,7 +9,7 @@
     --color-bg: #1a1a1a;
     --color-blueelements: #355cdf;
     --color-orangeelements: #ffa473;
-    --color-whitefonts: hsl(178, 31%, 82%);
+    --color-whitefonts: #bcbcbc;
 }
 :root {
     font-family: system-ui, Avenir, Helvetica, Arial, sans-serif;

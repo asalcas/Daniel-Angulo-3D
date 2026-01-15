@@ -3,8 +3,8 @@
         class="bg-[#1F1E1E] w-100% content-center items-center p-8 flex justify-between"
     >
         <div class="ml-10 font-bold">
-            <p class="logo text-xl">DANIEL</p>
-            <p class="logo text-xl -mt-2">ANGULO</p>
+            <h1 class="logo text-xl">DANIEL</h1>
+            <h1 class="logo text-xl -mt-2">ANGULO</h1>
         </div>
 
         <div class="flex w-40 items-center justify-between mr-10">

@@ -1,6 +1,6 @@
 <template>
     <div
-        class="p-8 gap-10 mx-12 my-10 flex flex-wrap justify-center sm:justify-between"
+        class="p-8 gap-10 mx-10 my-10 flex flex-wrap justify-center sm:justify-between"
     >
         <img
             class="stack"
